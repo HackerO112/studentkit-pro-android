@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Graduation/Toolkit Geometric Mark (pure vector SVG path, zero emojis) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30L28,42L54,54L80,42L54,30Z" />
+    <path
+        android:fillColor="#D1FAE5"
+        android:pathData="M36,48V62C36,68.6 44.1,74 54,74C63.9,74 72,68.6 72,62V48L54,56.5L36,48Z" />
+    <!-- Plus badge accent on top right -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M78,24A8,8 0 1,1 78,40A8,8 0 1,1 78,24Z" />
+    <path
+        android:fillColor="#0A0A0C"
+        android:pathData="M77,28H79V36H77ZM74,31H82V33H74Z" />
+</vector>

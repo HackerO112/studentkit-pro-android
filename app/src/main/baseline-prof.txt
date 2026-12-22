@@ -1,0 +1,8 @@
+# ART Baseline Profile rules for StudentKit Pro+ (AOT warm-up for Unisoc T603 / Cortex-A55 / Android 16)
+HSPLorg/studentkit/proplus/StudentKitApp;->**(**)**
+HSPLorg/studentkit/proplus/MainActivity;->**(**)**
+HSPLorg/studentkit/proplus/data/**;->**(**)**
+HSPLorg/studentkit/proplus/engine/**;->**(**)**
+HSPLorg/studentkit/proplus/ui/theme/**;->**(**)**
+HSPLorg/studentkit/proplus/ui/components/**;->**(**)**
+HSPLorg/studentkit/proplus/ui/screens/**;->**(**)**

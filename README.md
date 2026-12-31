@@ -1,13 +1,26 @@
-# StudentKit Pro Plus for Android
+<img src=".github/readme-cover.svg" width="100%" alt="StudentKit Pro+ — Keep your tools on your phone." />
 
-**StudentKit Pro+ for Android** is a free, offline student toolkit for Android. It bundles ~40 study, PDF, image, code and lab-file tools in a native Kotlin/Jetpack Compose shell (`app/src/main/assets/webapp/index.html`), so students can work without an internet connection.
+[Features](#guide-1)　·　[Build & Test](#guide-2)
 
-Native Kotlin/Compose shell with an offline bundled student toolkit web app.
+# StudentKit Pro+ for Android
+
+A Kotlin and Jetpack Compose shell bundles the student web toolkit locally. Use Saved Exports to find a previous result by filename or file type.
+
+> **Prefer the browser?**  
+> Use the [web edition](https://github.com/HackerO112/student-kitpro-plus) to explore the tools before building the Android app.
+
+<sub>I built this project with substantial help from AI tools, from early design through code and revisions.</sub>
+
+---
+
+<a name="guide-1"></a>
 
 ## Features
 - **Saved Exports browser**: Search saved files by name, filter by type (All, PDF, Images, Video, Other), and refresh the list.
 - Safe FileProvider sharing with a per-application authority (`${applicationId}.fileprovider`), so release and debug builds can coexist.
 - R8-minified release builds with bundled offline assets.
+
+<a name="guide-2"></a>
 
 ## Build & Test
 

@@ -1,6 +1,6 @@
 <img src=".github/readme-cover.svg" width="100%" alt="StudentKit Pro+ — Keep your tools on your phone." />
 
-[Features](#guide-1)　·　[Build & Test](#guide-2)
+[Visual tour](#tour)　·　[Features](#guide-1)　·　[Build & Test](#guide-2)
 
 # StudentKit Pro+ for Android
 
@@ -12,6 +12,18 @@ A Kotlin and Jetpack Compose shell bundles the student web toolkit locally. Use 
 <sub>I built this project with substantial help from AI tools, from early design through code and revisions.</sub>
 
 ---
+
+<a name="tour"></a>
+
+## Search the offline toolkit
+
+<a href=".github/walkthrough.jpg"><img src=".github/walkthrough.jpg" width="100%" alt="StudentKit home screen and local results for a PDF search." /></a>
+
+<sub>Browser captures of the web interface bundled inside the Android app. The native Android shell is outside this preview.</sub>
+
+1. Open the toolkit and type `PDF` in the search field.
+2. Select the document tool you need and save its output.
+3. Return to **Saved Exports** in Android to locate the file by type or name.
 
 <a name="guide-1"></a>
 
